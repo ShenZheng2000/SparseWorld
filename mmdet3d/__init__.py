@@ -19,7 +19,7 @@ def digit_version(version_str):
 
 
 mmcv_minimum_version = '1.5.2'
-mmcv_maximum_version = '1.7.0'
+mmcv_maximum_version = '1.7.2'  # prebuilt wheel; 1.7.0 has no cu118/torch2.0 build
 mmcv_version = digit_version(mmcv.__version__)
 
 
